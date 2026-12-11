@@ -11,6 +11,7 @@ Aplicación Android en Kotlin (Unidad 2 · Tema 8 de Aplicaciones Móviles, UTEQ
   - Si el drawer está abierto, lo cierra primero (`OnBackPressedCallback`).
   - Si no, delega la navegación hacia atrás al back stack de Navigation.
 - **Edge-to-edge** con `ViewCompat.setOnApplyWindowInsetsListener` para que el contenido no quede tapado por las barras del sistema.
+- **Identidad visual por fragment**: cada destino tiene su propio color de fondo, ícono grande y descripción corta, para distinguir de un vistazo en qué sección de la app se está.
 
 ## Estructura del proyecto
 
@@ -25,13 +26,15 @@ Aplicación Android en Kotlin (Unidad 2 · Tema 8 de Aplicaciones Móviles, UTEQ
 
 ## Capturas de pantalla
 
+Cada fragment tiene su propio color de fondo, ícono y descripción corta para distinguirse a simple vista.
+
 | Inicio | Menú lateral | Clientes |
 | :---: | :---: | :---: |
 | ![Inicio](img/inicio.png) | ![Menú lateral](img/menu.png) | ![Clientes](img/clientes.png) |
 
-| Detalle del cliente (flecha Up) | Productos |
-| :---: | :---: |
-| ![Detalle del cliente](img/detalle.png) | ![Productos](img/productos.png) |
+| Detalle del cliente (flecha Up) | Productos | Noticias UTEQ |
+| :---: | :---: | :---: |
+| ![Detalle del cliente](img/detalle.png) | ![Productos](img/productos.png) | ![Noticias UTEQ](img/noticias.png) |
 
 ## Pruebas y verificación
 

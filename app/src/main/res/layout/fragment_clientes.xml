@@ -4,17 +4,39 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center">
+    android:gravity="center"
+    android:background="#EDE7F6"
+    android:padding="32dp">
+
+    <ImageView
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:src="@drawable/ic_person"
+        android:tint="#5E35B1"
+        android:contentDescription="@null" />
 
     <TextView
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
         android:textAlignment="center"
-        android:text="CLIENTES" />
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#4527A0"
+        android:text="Clientes" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textAlignment="center"
+        android:textColor="#5E35B1"
+        android:text="Listado y seguimiento de clientes" />
+
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btn_detalle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="24dp"
         android:text="Ver Detalles" />
 </LinearLayout>
